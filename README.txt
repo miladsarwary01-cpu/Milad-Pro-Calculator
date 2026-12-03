@@ -1,0 +1,1 @@
+Milad Pro Calculator project. This ZIP is source code, not an APK yet. Upload the files to a GitHub repository, then open Actions and run Build Android APK. Download the Milad-Pro-Calculator-APK artifact when the workflow succeeds. Requires a GitHub account and internet access.
